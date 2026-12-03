@@ -214,10 +214,12 @@ exports.CatElm_visualization = class CatElm_visualization extends Object {
           if((this.rotate != -1 || elm.orientation == $p.enm.orientations.Горизонтальная) && angle_hor != this.angle_hor){
             subpath.rotation = angle_hor - this.angle_hor;
           }
+          
+          const pb1 = outer.getNearestPoint(elm.corns(1));
+          offset += outer.getOffsetOf(pb1);
+          //offset += generatrix.getOffsetOf(generatrix.getNearestPoint(elm.corns(1)));
 
-          offset += generatrix.getOffsetOf(generatrix.getNearestPoint(elm.corns(1)));
-
-          const p0 = generatrix.getPointAt(offset > generatrix.length ? generatrix.length : offset || 0);
+          const p0 = outer.getPointAt(offset > outer.length ? outer.length : offset || 0);
 
           if(this.elm_side == -1){
             // в середине элемента

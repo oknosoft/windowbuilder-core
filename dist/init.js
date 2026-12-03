@@ -1617,9 +1617,9 @@ set params(v){this._setter_ts('params',v)}
             subpath.rotation = angle_hor - this.angle_hor;
           }
 
-          offset += generatrix.getOffsetOf(generatrix.getNearestPoint(elm.corns(1)));
-
-          const p0 = generatrix.getPointAt(offset > generatrix.length ? generatrix.length : offset || 0);
+                    const pb1 = outer.getNearestPoint(elm.corns(1));
+          offset += outer.getOffsetOf(pb1);
+          const p0 = outer.getPointAt(offset > outer.length ? outer.length : offset || 0);
 
           if(this.elm_side == -1){
             const p1 = inner.getNearestPoint(p0);
