@@ -684,6 +684,14 @@ class BuilderElement extends paper.Group {
   set owner(v) {
     this._attr.owner = v;
   }
+  get layer() {
+    return super.layer;
+  }
+  set layer(v) {
+    if (this.parent.layer !== v && v instanceof paper.Layer) {
+      this.parent = v;
+    }
+  }
   nearest() {}
   get generatrix() {
     return this._attr.generatrix;

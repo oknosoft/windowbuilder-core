@@ -98,6 +98,19 @@ class BuilderElement extends paper.Group {
   }
 
   /**
+   * Обход ошибки установки слоя
+   * @type {paper.Layer}
+   */
+  get layer() {
+    return super.layer;
+  }
+  set layer(v) {
+    if (this.parent.layer !== v && v instanceof paper.Layer) {
+      this.parent = v;
+    }
+  }
+
+  /**
    * @summary Примыкающий внешний элемент
    * @desc имеет смысл для сегментов створок, доборов и рам с внешними соединителями
    * @abstract
