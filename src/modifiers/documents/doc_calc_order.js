@@ -2772,8 +2772,17 @@ $p.DocCalc_orderProductionRow = class DocCalc_orderProductionRow extends $p.DocC
       }
       
       // количество по умолчанию
-      if(field === 'nom' && !this.quantity) {
-        _obj.quantity = 1;
+      if(field === 'nom') {
+        if(!this.quantity) {
+          _obj.quantity = 1;
+        }
+        const {nom, dop: {nom_group_old}} = this;
+        if(nom_group_old && nom.nom_group != nom_group_old) {
+          this.dop = {
+            nom_group: undefined,
+            nom_group_old: nom.nom_group.valueOf(),
+          };
+        }
       }
 
       // рассчитаем цены
@@ -2939,8 +2948,13 @@ $p.DocCalc_orderProductionRow = class DocCalc_orderProductionRow extends $p.DocC
     return nom_group ? $p.cat.nom_groups.get(nom_group) : nom.nom_group;
   }
   set nom_group(v) {
-    const {nom_group} = this.nom;
-    this.dop = {nom_group: (v && !v.empty?.() && nom_group != v) ? v.valueOf() : undefined};
+    const {nom_group, nom} = this;
+    if(nom_group != v) {
+      this.dop = {
+        nom_group: (v && !v.empty?.() && nom.nom_group != v) ? v.valueOf() : undefined,
+        nom_group_old: nom.nom_group.valueOf(),
+      };
+    }
   }
 
 };
