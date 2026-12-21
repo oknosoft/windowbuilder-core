@@ -2259,7 +2259,25 @@ class CatSupplier_restrictionsManager extends CatManager {
       row.specify = Array.from(noms).map(v => v.name).join(',');
     }
   }
-}
+
+  checkDirect(nom, cx, date) {
+    const {index} = this;
+    if(index.has(nom)) {
+      const rows = index.get(nom).filter(row => date >= row.period);
+      for(const row of rows) {
+        const {characteristic} = row;
+        if(characteristic === cx || cx.empty() && !characteristic) {
+          return {
+            nom: row.procedure,
+            specify: nom.name,
+            elm: 0,
+          };
+        }
+      }
+    }
+  }
+
+  }
 $p.cat.create('supplier_restrictions', CatSupplier_restrictionsManager, false);
 class CatProject_categories extends CatObj{
 get note(){return this._getter('note')}

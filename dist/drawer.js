@@ -21660,7 +21660,7 @@ $p.DocCalc_order = class DocCalc_order extends $p.DocCalc_order {
       let critical, text = '';
       errors.forEach((errors, characteristic) => {
         if (characteristic instanceof $p.CatCharacteristics) {
-          text += `<b>${characteristic.name}:</b><br/>`;
+          text += `<b>${(characteristic.specification.count() && characteristic.name) || 'Отдельная позиция'}:</b><br/>`;
           errors.forEach((elms, nom) => {
             text += `${nom?.name || nom} - элементы:${Array.from(elms)}<br/>`;
             if(nom.elm_type == ОшибкаКритическая) {
@@ -22052,7 +22052,7 @@ $p.DocCalc_order = class DocCalc_order extends $p.DocCalc_order {
     let doc_amount = 0, internal = 0;
     const errors = this._data.errors = new Map();
     const {price_date: date, rounding} = this;
-    const {cat: {margin_coefficients}, enm: {elm_types: {ОшибкаКритическая, ОшибкаИнфо}}, job_prm} = $p;
+    const {cat: {margin_coefficients, supplier_restrictions}, enm: {elm_types: {ОшибкаКритическая, ОшибкаИнфо}}, job_prm} = $p;
     this.production.forEach((calc_order_row) => {
       const {amount, amount_internal, characteristic, nom, discount_percent, discount_percent_internal} = calc_order_row;
       doc_amount += amount;
@@ -22087,7 +22087,16 @@ $p.DocCalc_order = class DocCalc_order extends $p.DocCalc_order {
           })
         }
       }
-      characteristic.specification.forEach(registerError);
+      const {specification} = characteristic;
+      if(specification.count()) {
+        specification.forEach(registerError);
+      }
+      else {
+        const err = supplier_restrictions.checkDirect(nom, characteristic, date);
+        if(err) {
+          registerError(err);
+        }
+      }
     });
     this.doc_amount = doc_amount.round(rounding);
     this.amount_internal = internal.round(rounding);
