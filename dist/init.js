@@ -1140,20 +1140,6 @@ set predefined_name(v){this._setter('predefined_name',v)}
 }
 $p.CatWork_center_kinds = CatWork_center_kinds;
 $p.cat.create('work_center_kinds');
-class CatProperty_values_hierarchy extends CatObj{
-get heft(){return this._getter('heft')}
-set heft(v){this._setter('heft',v)}
-get full_name(){return this._getter('full_name')}
-set full_name(v){this._setter('full_name',v)}
-get sorting_field(){return this._getter('sorting_field')}
-set sorting_field(v){this._setter('sorting_field',v)}
-get owner(){return this._getter('owner')}
-set owner(v){this._setter('owner',v)}
-get parent(){return this._getter('parent')}
-set parent(v){this._setter('parent',v)}
-}
-$p.CatProperty_values_hierarchy = CatProperty_values_hierarchy;
-$p.cat.create('property_values_hierarchy');
 class CatBanks_qualifier extends CatObj{
 get correspondent_account(){return this._getter('correspondent_account')}
 set correspondent_account(v){this._setter('correspondent_account',v)}
@@ -1770,515 +1756,6 @@ set values(v){this._setter('values',v)}
 }
 $p.CatHttp_apisParamsRow = CatHttp_apisParamsRow;
 $p.cat.create('http_apis');
-class CatWork_centers extends CatObj{
-get department(){return this._getter('department')}
-set department(v){this._setter('department',v)}
-get plan_multiplicity(){return this._getter('plan_multiplicity')}
-set plan_multiplicity(v){this._setter('plan_multiplicity',v)}
-get available(){return this._getter('available')}
-set available(v){this._setter('available',v)}
-get parent(){return this._getter('parent')}
-set parent(v){this._setter('parent',v)}
-get work_center_kinds(){return this._getter_ts('work_center_kinds')}
-set work_center_kinds(v){this._setter_ts('work_center_kinds',v)}
-get extra_fields(){return this._getter_ts('extra_fields')}
-set extra_fields(v){this._setter_ts('extra_fields',v)}
-get time_standard(){return this._getter_ts('time_standard')}
-set time_standard(v){this._setter_ts('time_standard',v)}
-}
-$p.CatWork_centers = CatWork_centers;
-class CatWork_centersWork_center_kindsRow extends TabularSectionRow{
-get kind(){return this._getter('kind')}
-set kind(v){this._setter('kind',v)}
-}
-$p.CatWork_centersWork_center_kindsRow = CatWork_centersWork_center_kindsRow;
-class CatWork_centersTime_standardRow extends TabularSectionRow{
-get recipient(){return this._getter('recipient')}
-set recipient(v){this._setter('recipient',v)}
-get event_time(){return this._getter('event_time')}
-set event_time(v){this._setter('event_time',v)}
-get work_shift(){return this._getter('work_shift')}
-set work_shift(v){this._setter('work_shift',v)}
-}
-$p.CatWork_centersTime_standardRow = CatWork_centersTime_standardRow;
-$p.cat.create('work_centers');
-class CatSpecifications extends CatObj{
-get calc_order(){return this._getter('calc_order')}
-set calc_order(v){this._setter('calc_order',v)}
-get characteristic(){return this._getter('characteristic')}
-set characteristic(v){this._setter('characteristic',v)}
-get production_kind(){return this._getter('production_kind')}
-set production_kind(v){this._setter('production_kind',v)}
-get owner(){return this._getter('owner')}
-set owner(v){this._setter('owner',v)}
-get composition(){return this._getter_ts('composition')}
-set composition(v){this._setter_ts('composition',v)}
-get procedures(){return this._getter_ts('procedures')}
-set procedures(v){this._setter_ts('procedures',v)}
-}
-$p.CatSpecifications = CatSpecifications;
-class CatSpecificationsCompositionRow extends TabularSectionRow{
-get composition_kinds(){return this._getter('composition_kinds')}
-set composition_kinds(v){this._setter('composition_kinds',v)}
-get nom(){return this._getter('nom')}
-set nom(v){this._setter('nom',v)}
-get characteristic(){return this._getter('characteristic')}
-set characteristic(v){this._setter('characteristic',v)}
-get unit(){return this._getter('unit')}
-set unit(v){this._setter('unit',v)}
-get specification(){return this._getter('specification')}
-set specification(v){this._setter('specification',v)}
-get quantity(){return this._getter('quantity')}
-set quantity(v){this._setter('quantity',v)}
-get cost_part(){return this._getter('cost_part')}
-set cost_part(v){this._setter('cost_part',v)}
-get stage(){return this._getter('stage')}
-set stage(v){this._setter('stage',v)}
-get elm(){return this._getter('elm')}
-set elm(v){this._setter('elm',v)}
-get region(){return this._getter('region')}
-set region(v){this._setter('region',v)}
-get clr(){return $p.cat.clrs.getter(this._obj.clr)}
-set clr(v){this._setter('clr',v)}
-get len(){return this._getter('len')}
-set len(v){this._setter('len',v)}
-get width(){return this._getter('width')}
-set width(v){this._setter('width',v)}
-get depth(){return this._getter('depth')}
-set depth(v){this._setter('depth',v)}
-get s(){return this._getter('s')}
-set s(v){this._setter('s',v)}
-get alp1(){return this._getter('alp1')}
-set alp1(v){this._setter('alp1',v)}
-get alp2(){return this._getter('alp2')}
-set alp2(v){this._setter('alp2',v)}
-get qty(){return this._getter('qty')}
-set qty(v){this._setter('qty',v)}
-get totqty(){return this._getter('totqty')}
-set totqty(v){this._setter('totqty',v)}
-get price(){return this._getter('price')}
-set price(v){this._setter('price',v)}
-get amount(){return this._getter('amount')}
-set amount(v){this._setter('amount',v)}
-get amount_marged(){return this._getter('amount_marged')}
-set amount_marged(v){this._setter('amount_marged',v)}
-get origin(){return this._getter('origin')}
-set origin(v){this._setter('origin',v)}
-get half_stuff(){return this._getter('half_stuff')}
-set half_stuff(v){this._setter('half_stuff',v)}
-}
-$p.CatSpecificationsCompositionRow = CatSpecificationsCompositionRow;
-class CatSpecificationsProceduresRow extends TabularSectionRow{
-get procedure(){return this._getter('procedure')}
-set procedure(v){this._setter('procedure',v)}
-get time_standard(){return this._getter('time_standard')}
-set time_standard(v){this._setter('time_standard',v)}
-get quantity(){return this._getter('quantity')}
-set quantity(v){this._setter('quantity',v)}
-get stage(){return this._getter('stage')}
-set stage(v){this._setter('stage',v)}
-}
-$p.CatSpecificationsProceduresRow = CatSpecificationsProceduresRow;
-$p.cat.create('specifications');
-class CatPlanning_keys extends CatObj{
-get obj(){return this._getter('obj')}
-set obj(v){this._setter('obj',v)}
-get specimen(){return this._getter('specimen')}
-set specimen(v){this._setter('specimen',v)}
-get elm(){return this._getter('elm')}
-set elm(v){this._setter('elm',v)}
-get region(){return this._getter('region')}
-set region(v){this._setter('region',v)}
-get type(){return this._getter('type')}
-set type(v){this._setter('type',v)}
-get calc_order(){return this._getter('calc_order')}
-set calc_order(v){this._setter('calc_order',v)}
-}
-$p.CatPlanning_keys = CatPlanning_keys;
-$p.cat.create('planning_keys');
-class CatProduct_fragments extends CatObj{
-get calc_order(){return this._getter('calc_order')}
-set calc_order(v){this._setter('calc_order',v)}
-get route(){return this._getter('route')}
-set route(v){this._setter('route',v)}
-get force_route(){return this._getter('force_route')}
-set force_route(v){this._setter('force_route',v)}
-get exclude_route(){return this._getter('exclude_route')}
-set exclude_route(v){this._setter('exclude_route',v)}
-get branch(){return this._getter('branch')}
-set branch(v){this._setter('branch',v)}
-get composition(){return this._getter_ts('composition')}
-set composition(v){this._setter_ts('composition',v)}
-}
-$p.CatProduct_fragments = CatProduct_fragments;
-class CatProduct_fragmentsCompositionRow extends TabularSectionRow{
-get characteristic(){return this._getter('characteristic')}
-set characteristic(v){this._setter('characteristic',v)}
-get elm(){return this._getter('elm')}
-set elm(v){this._setter('elm',v)}
-}
-$p.CatProduct_fragmentsCompositionRow = CatProduct_fragmentsCompositionRow;
-$p.cat.create('product_fragments');
-class CatProducts extends CatObj{
-get calc_order(){return this._getter('calc_order')}
-set calc_order(v){this._setter('calc_order',v)}
-get note(){return this._getter('note')}
-set note(v){this._setter('note',v)}
-get obj_delivery_state(){return this._getter('obj_delivery_state')}
-set obj_delivery_state(v){this._setter('obj_delivery_state',v)}
-get route(){return this._getter('route')}
-set route(v){this._setter('route',v)}
-get force_route(){return this._getter('force_route')}
-set force_route(v){this._setter('force_route',v)}
-get exclude_route(){return this._getter('exclude_route')}
-set exclude_route(v){this._setter('exclude_route',v)}
-get branch(){return this._getter('branch')}
-set branch(v){this._setter('branch',v)}
-get owner(){return this._getter('owner')}
-set owner(v){this._setter('owner',v)}
-get links(){return this._getter_ts('links')}
-set links(v){this._setter_ts('links',v)}
-get struct(){return this._getter_ts('struct')}
-set struct(v){this._setter_ts('struct',v)}
-get params(){return this._getter_ts('params')}
-set params(v){this._setter_ts('params',v)}
-get profiles(){return this._getter_ts('profiles')}
-set profiles(v){this._setter_ts('profiles',v)}
-}
-$p.CatProducts = CatProducts;
-class CatProductsLinksRow extends TabularSectionRow{
-get kind(){return this._getter('kind')}
-set kind(v){this._setter('kind',v)}
-get obj(){return this._getter('obj')}
-set obj(v){this._setter('obj',v)}
-get address(){return this._getter('address')}
-set address(v){this._setter('address',v)}
-}
-$p.CatProductsLinksRow = CatProductsLinksRow;
-class CatProductsStructRow extends TabularSectionRow{
-get kind(){return this._getter('kind')}
-set kind(v){this._setter('kind',v)}
-get region(){return this._getter('region')}
-set region(v){this._setter('region',v)}
-get parent(){return this._getter('parent')}
-set parent(v){this._setter('parent',v)}
-get address(){return this._getter('address')}
-set address(v){this._setter('address',v)}
-get sys(){return this._getter('sys')}
-set sys(v){this._setter('sys',v)}
-get inset(){return this._getter('inset')}
-set inset(v){this._setter('inset',v)}
-get open_type(){return this._getter('open_type')}
-set open_type(v){this._setter('open_type',v)}
-get direction(){return this._getter('direction')}
-set direction(v){this._setter('direction',v)}
-get furn(){return this._getter('furn')}
-set furn(v){this._setter('furn',v)}
-get params(){return this._getter('params')}
-set params(v){this._setter('params',v)}
-get svg_path(){return this._getter('svg_path')}
-set svg_path(v){this._setter('svg_path',v)}
-get children(){return this._getter('children')}
-set children(v){this._setter('children',v)}
-get profiles(){return this._getter('profiles')}
-set profiles(v){this._setter('profiles',v)}
-}
-$p.CatProductsStructRow = CatProductsStructRow;
-class CatProductsParamsRow extends TabularSectionRow{
-get param(){return this._getter('param')}
-set param(v){this._setter('param',v)}
-get value(){return this._getter('value')}
-set value(v){this._setter('value',v)}
-get hide(){return this._getter('hide')}
-set hide(v){this._setter('hide',v)}
-}
-$p.CatProductsParamsRow = CatProductsParamsRow;
-class CatProductsProfilesRow extends TabularSectionRow{
-get bv(){return this._getter('bv')}
-set bv(v){this._setter('bv',v)}
-get bx(){return this._getter('bx')}
-set bx(v){this._setter('bx',v)}
-get by(){return this._getter('by')}
-set by(v){this._setter('by',v)}
-get bcnn(){return this._getter('bcnn')}
-set bcnn(v){this._setter('bcnn',v)}
-get bcnno(){return this._getter('bcnno')}
-set bcnno(v){this._setter('bcnno',v)}
-get ev(){return this._getter('ev')}
-set ev(v){this._setter('ev',v)}
-get ex(){return this._getter('ex')}
-set ex(v){this._setter('ex',v)}
-get ey(){return this._getter('ey')}
-set ey(v){this._setter('ey',v)}
-get ecnn(){return this._getter('ecnn')}
-set ecnn(v){this._setter('ecnn',v)}
-get ecnno(){return this._getter('ecnno')}
-set ecnno(v){this._setter('ecnno',v)}
-get offset(){return this._getter('offset')}
-set offset(v){this._setter('offset',v)}
-get svg_path(){return this._getter('svg_path')}
-set svg_path(v){this._setter('svg_path',v)}
-get params(){return this._getter('params')}
-set params(v){this._setter('params',v)}
-get children(){return this._getter('children')}
-set children(v){this._setter('children',v)}
-}
-$p.CatProductsProfilesRow = CatProductsProfilesRow;
-$p.cat.create('products');
-class CatMargin_coefficients extends CatObj{
-get is_buyer(){return this._getter('is_buyer')}
-set is_buyer(v){this._setter('is_buyer',v)}
-get kind(){return this._getter('kind')}
-set kind(v){this._setter('kind',v)}
-get owner(){return this._getter('owner')}
-set owner(v){this._setter('owner',v)}
-get extra_charge(){return this._getter_ts('extra_charge')}
-set extra_charge(v){this._setter_ts('extra_charge',v)}
-}
-$p.CatMargin_coefficients = CatMargin_coefficients;
-class CatMargin_coefficientsExtra_chargeRow extends TabularSectionRow{
-get period(){return this._getter('period')}
-set period(v){this._setter('period',v)}
-get obj(){return this._getter('obj')}
-set obj(v){this._setter('obj',v)}
-get coefficient(){return this._getter('coefficient')}
-set coefficient(v){this._setter('coefficient',v)}
-}
-$p.CatMargin_coefficientsExtra_chargeRow = CatMargin_coefficientsExtra_chargeRow;
-class CatMargin_coefficientsManager extends CatManager {
-
-  slice({date, kind = 0, calc_order_row}) {
-    const {CoefficientsMap} = this.constructor;
-    const res = new CoefficientsMap();
-    const {branch, partner} = calc_order_row._owner._owner;
-    let source;
-    this.find_rows({kind, is_buyer: partner.abc}, obj => {
-      if(obj.owner instanceof CatAbonents && obj.extra_charge.count()) {
-        source = obj;
-        return false;
-      }
-    });
-    if(branch instanceof CatBranches && !branch.empty()) {
-      this.find_rows({kind, is_buyer: partner.abc}, obj => {
-        if(obj.owner && branch._hierarchy(obj.owner) && obj.extra_charge.count()){
-          if(source.owner instanceof CatAbonents || obj.owner._hierarchy(source.owner)) {
-            source = obj;
-          }
-          if(branch === obj.owner) {
-            return false;
-          }
-        }
-      });
-    }
-    for(const row of (source?.extra_charge || [])) {
-      if(row.period > date) {
-        continue;
-      }
-      const obj = row.obj || null;
-      if(obj instanceof CatParameters_keys) {
-        if(obj.check_condition({calc_order_row})) {
-          res.clear();
-          const coefficient = row.coefficient || 0;
-          res.coefficient = () => coefficient;
-          break;
-        }
-        else {
-          continue;
-        }        
-      }
-      res.set(obj, row);
-    }
-    return res;
-  }
-
-    static CoefficientsMap = class CoefficientsMap extends Map {
-
-        constructor() {
-      super();
-      const {pricing} = $p.job_prm;
-      this.price_groups = pricing.displacing_price_group || [];
-      this.nom_groups = pricing.displacing_nom_group || {};
-    }
-
-    replenish(obj, ox) {
-      for(const [key, value] of this) {
-        if(key && obj._hierarchy(key)) {
-          if(obj === key) {
-            this.set(obj, value);
-            break;
-          }
-          if(obj.parent === key || !this.has(obj)) {
-            this.set(obj, value);
-          }
-        }
-      }
-      if(!this.has(obj) && ox) {
-        const pl = ox.owner.nom_group;
-        if(!pl.empty()) {
-          if(!this.has(pl)) {
-            this.replenish(pl);
-          }
-          if(this.has(pl)) {
-            this.set(obj, this.get(pl));
-          }
-        }
-      }
-    }
-
-    coefficient(row) {
-      let {_owner: {_owner}, nom: {price_group}} = row;
-      let obj, crow;
-      if(this.price_groups.includes(price_group)) {
-        obj = price_group;
-      }
-      else {
-        crow = row.elm < 0 && _owner.constructions.find({cnstr: -row.elm});
-        obj = crow?.furn || _owner.sys;
-        if(obj.empty()) {
-          const {leading_product, origin} = _owner;
-          if(leading_product.empty()) {
-            obj = origin;
-          }
-          else {
-            const {owner} = _owner;
-            const map = this.nom_groups[owner.ref] || this.nom_groups[owner.nom_group.ref];
-            if(map) {
-              obj = map;
-            }
-            else {
-              obj = leading_product.sys;
-              _owner = leading_product;
-            }
-          }
-        }  
-      }
-
-            if(!this.has(obj)) {
-        this.replenish(obj, _owner);
-        if(!this.has(obj)) {
-          if(obj instanceof CatInsert_bind) {
-            for(const {inset} of obj.inserts) {
-              if(!this.has(inset)) {
-                this.replenish(inset, _owner);
-              }
-              if(this.has(inset)) {
-                this.set(obj, this.get(inset));
-                break;
-              }
-              else {
-                this.set(obj, this.get(null) || {coefficient: 0});
-              }
-            }
-          }
-          else if(obj === crow?.furn) {
-            const {sys} = _owner;
-            if(!this.has(sys)) {
-              this.replenish(sys, _owner);
-            }
-            if(this.has(sys)) {
-              this.set(obj, this.get(sys));
-            }
-            else {
-              this.set(obj, this.get(null) || {coefficient: 0});
-            }
-          }
-          else {
-            this.set(obj, this.get(null) || {coefficient: 0});
-          }
-        }
-      }
-      return this.get(obj).coefficient || 0;
-    }
-  }
-}
-$p.cat.create('margin_coefficients', CatMargin_coefficientsManager, false);
-class CatSupplier_restrictions extends CatObj{
-get recipient(){return this._getter('recipient')}
-set recipient(v){this._setter('recipient',v)}
-get composition(){return this._getter_ts('composition')}
-set composition(v){this._setter_ts('composition',v)}
-}
-$p.CatSupplier_restrictions = CatSupplier_restrictions;
-class CatSupplier_restrictionsCompositionRow extends TabularSectionRow{
-get period(){return this._getter('period')}
-set period(v){this._setter('period',v)}
-get nom(){return this._getter('nom')}
-set nom(v){this._setter('nom',v)}
-get characteristic(){return this._getter('characteristic')}
-set characteristic(v){this._setter('characteristic',v)}
-get procedure(){return this._getter('procedure')}
-set procedure(v){this._setter('procedure',v)}
-}
-$p.CatSupplier_restrictionsCompositionRow = CatSupplier_restrictionsCompositionRow;
-class CatSupplier_restrictionsManager extends CatManager {
-
-  load_array(aattr, force) {
-    const res = super.load_array(aattr, force);
-    if(!this.index) {
-      this.index = new Map();
-    }
-    const {index} = this;
-    for(const {composition} of res) {
-      for(const {period, nom, characteristic, procedure} of composition) {
-        if(!index.has(nom)) {
-          index.set(nom, []);
-        }
-        index.get(nom).push({period, characteristic, procedure});
-      }
-    }
-    for(const [nom, rows] of index) {
-      rows.sort((a, b) => a.period - b.period);
-    }
-
-    return res;
-  }
-
-    check(specification, noms, date) {
-    const {index} = this;
-    const add = new Map();
-    for(const [nom, cxs] of noms) {
-      if(index.has(nom)) {
-        const rows = index.get(nom).filter(row => date >= row.period);
-        if(rows.length) {
-          for(const cx of cxs) {
-            for(const row of rows) {
-              const {characteristic} = row;
-              if(characteristic === cx) {
-                if(!add.has(row.procedure)) {
-                  add.set(row.procedure, new Set());
-                }
-                add.get(row.procedure).add(nom);
-              }
-            }
-          }
-        }
-      }
-    }
-    for(const [nom, noms] of add) {
-      const row = specification.add({nom, dop: -2});
-      row.specify = Array.from(noms).map(v => v.name).join(',');
-    }
-  }
-
-  checkDirect(nom, cx, date) {
-    const {index} = this;
-    if(index.has(nom)) {
-      const rows = index.get(nom).filter(row => date >= row.period);
-      for(const row of rows) {
-        const {characteristic} = row;
-        if(characteristic === cx || cx.empty() && !characteristic) {
-          return {
-            nom: row.procedure,
-            specify: nom.name,
-            elm: 0,
-          };
-        }
-      }
-    }
-  }
-
-  }
-$p.cat.create('supplier_restrictions', CatSupplier_restrictionsManager, false);
 class CatProject_categories extends CatObj{
 get note(){return this._getter('note')}
 set note(v){this._setter('note',v)}
@@ -2294,155 +1771,6 @@ set grouping(v){this._setter('grouping',v)}
 }
 $p.CatProject_categoriesStagesRow = CatProject_categoriesStagesRow;
 $p.cat.create('project_categories');
-class CatProject_stages extends CatObj{
-get note(){return this._getter('note')}
-set note(v){this._setter('note',v)}
-get grouping(){return this._getter('grouping')}
-set grouping(v){this._setter('grouping',v)}
-}
-$p.CatProject_stages = CatProject_stages;
-$p.cat.create('project_stages');
-class CatBranches extends CatObj{
-get suffix(){return this._getter('suffix')}
-set suffix(v){this._setter('suffix',v)}
-get lang(){return this._getter('lang')}
-set lang(v){this._setter('lang',v)}
-get direct(){return this._getter('direct')}
-set direct(v){this._setter('direct',v)}
-get use(){return this._getter('use')}
-set use(v){this._setter('use',v)}
-get no_mdm(){return this._getter('no_mdm')}
-set no_mdm(v){this._setter('no_mdm',v)}
-get no_partners(){return this._getter('no_partners')}
-set no_partners(v){this._setter('no_partners',v)}
-get no_divisions(){return this._getter('no_divisions')}
-set no_divisions(v){this._setter('no_divisions',v)}
-get filter(){return this._getter('filter')}
-set filter(v){this._setter('filter',v)}
-get part(){return this._getter('part')}
-set part(v){this._setter('part',v)}
-get parent(){return this._getter('parent')}
-set parent(v){this._setter('parent',v)}
-get organizations(){return this._getter_ts('organizations')}
-set organizations(v){this._setter_ts('organizations',v)}
-get partners(){return this._getter_ts('partners')}
-set partners(v){this._setter_ts('partners',v)}
-get divisions(){return this._getter_ts('divisions')}
-set divisions(v){this._setter_ts('divisions',v)}
-get price_types(){return this._getter_ts('price_types')}
-set price_types(v){this._setter_ts('price_types',v)}
-get keys(){return this._getter_ts('keys')}
-set keys(v){this._setter_ts('keys',v)}
-get extra_fields(){return this._getter_ts('extra_fields')}
-set extra_fields(v){this._setter_ts('extra_fields',v)}
-get formulas(){return this._getter_ts('formulas')}
-set formulas(v){this._setter_ts('formulas',v)}
-}
-$p.CatBranches = CatBranches;
-class CatBranchesOrganizationsRow extends TabularSectionRow{
-get acl_obj(){return this._getter('acl_obj')}
-set acl_obj(v){this._setter('acl_obj',v)}
-get by_default(){return this._getter('by_default')}
-set by_default(v){this._setter('by_default',v)}
-}
-$p.CatBranchesOrganizationsRow = CatBranchesOrganizationsRow;
-class CatBranchesPartnersRow extends TabularSectionRow{
-get acl_obj(){return this._getter('acl_obj')}
-set acl_obj(v){this._setter('acl_obj',v)}
-get by_default(){return this._getter('by_default')}
-set by_default(v){this._setter('by_default',v)}
-}
-$p.CatBranchesPartnersRow = CatBranchesPartnersRow;
-class CatBranchesDivisionsRow extends TabularSectionRow{
-get acl_obj(){return this._getter('acl_obj')}
-set acl_obj(v){this._setter('acl_obj',v)}
-get by_default(){return this._getter('by_default')}
-set by_default(v){this._setter('by_default',v)}
-}
-$p.CatBranchesDivisionsRow = CatBranchesDivisionsRow;
-class CatBranchesPrice_typesRow extends TabularSectionRow{
-get acl_obj(){return this._getter('acl_obj')}
-set acl_obj(v){this._setter('acl_obj',v)}
-}
-$p.CatBranchesPrice_typesRow = CatBranchesPrice_typesRow;
-class CatBranchesKeysRow extends TabularSectionRow{
-get acl_obj(){return this._getter('acl_obj')}
-set acl_obj(v){this._setter('acl_obj',v)}
-}
-$p.CatBranchesKeysRow = CatBranchesKeysRow;
-class CatBranchesFormulasRow extends TabularSectionRow{
-get acl_obj(){return this._getter('acl_obj')}
-set acl_obj(v){this._setter('acl_obj',v)}
-get exclude(){return this._getter('exclude')}
-set exclude(v){this._setter('exclude',v)}
-}
-$p.CatBranchesFormulasRow = CatBranchesFormulasRow;
-class CatBranchesManager extends CatManager {
-
-  constructor (owner, class_name) {
-    super(owner, class_name);
-
-    const {adapters: {pouch}, job_prm, enm, cat, dp} = $p;
-
-    !job_prm.is_node && pouch.once('pouch_complete_loaded', () => {
-      const {current_user} = $p;
-
-      let next = Promise.resolve();
-
-      if(job_prm.properties && current_user && !current_user.branch.empty() && job_prm.builder) {
-
-        const {ПараметрВыбора} = enm.parameters_keys_applying;
-        const {furn, sys, client_of_dealer_mode} = job_prm.properties;
-
-        const branch_filter = job_prm.builder.branch_filter = {furn: [], sys: []};
-        next.then(() => current_user.branch.is_new() ? current_user.branch.load() : current_user.branch)
-          .then(({keys, divisions}) => {
-            const add = ({acl_obj}) => {
-              if(acl_obj.applying == ПараметрВыбора) {
-                acl_obj.params.forEach(({property, value}) => {
-                  if(property === furn) {
-                    !branch_filter.furn.includes(value) && branch_filter.furn.push(value);
-                  }
-                  else if(property === sys) {
-                    !branch_filter.sys.includes(value) && branch_filter.sys.push(value);
-                  }
-                });
-              }
-            };
-            keys.forEach(add);
-            divisions.forEach(({acl_obj}) => {
-              acl_obj.keys.forEach(add);
-              acl_obj.extra_fields.find_rows({property: client_of_dealer_mode}, ({value}) => {
-                job_prm.builder.client_of_dealer_mode = value;
-              });
-            });
-          })
-          .then(() => {
-
-            if(branch_filter.furn.length) {
-              const mf = cat.characteristics.metadata('constructions').fields.furn;
-              mf.choice_params.push({
-                name: 'ref',
-                path: {inh: branch_filter.furn}
-              });
-            }
-            if(branch_filter.sys.length) {
-              const mf = dp.buyers_order.metadata().fields.sys;
-              mf.choice_params = [{
-                name: 'ref',
-                path: {inh: branch_filter.sys}
-              }];
-            }
-
-          })
-          .catch((err) => null);
-
-      }
-    });
-  }
-
-}
-$p.cat.create('branches', CatBranchesManager, false);
 class CatCurrencies extends CatObj{
 get name_full(){return this._getter('name_full')}
 set name_full(v){this._setter('name_full',v)}
@@ -2605,22 +1933,6 @@ set rate(v){this._setter('rate',v)}
 }
 $p.CatContractsConditionRow = CatContractsConditionRow;
 $p.cat.create('contracts');
-class CatNom_units extends CatObj{
-get qualifier_unit(){return this._getter('qualifier_unit')}
-set qualifier_unit(v){this._setter('qualifier_unit',v)}
-get heft(){return this._getter('heft')}
-set heft(v){this._setter('heft',v)}
-get volume(){return this._getter('volume')}
-set volume(v){this._setter('volume',v)}
-get coefficient(){return this._getter('coefficient')}
-set coefficient(v){this._setter('coefficient',v)}
-get rounding_threshold(){return this._getter('rounding_threshold')}
-set rounding_threshold(v){this._setter('rounding_threshold',v)}
-get owner(){return this._getter('owner')}
-set owner(v){this._setter('owner',v)}
-}
-$p.CatNom_units = CatNom_units;
-$p.cat.create('nom_units');
 class CatProperty_values extends CatObj{
 get heft(){return this._getter('heft')}
 set heft(v){this._setter('heft',v)}
@@ -2643,14 +1955,6 @@ set parent(v){this._setter('parent',v)}
 }
 $p.CatProperty_values = CatProperty_values;
 $p.cat.create('property_values');
-class CatMeta_ids extends CatObj{
-get full_moniker(){return this._getter('full_moniker')}
-set full_moniker(v){this._setter('full_moniker',v)}
-get parent(){return this._getter('parent')}
-set parent(v){this._setter('parent',v)}
-}
-$p.CatMeta_ids = CatMeta_ids;
-$p.cat.create('meta_ids');
 class CatCashboxes extends CatObj{
 get funds_currency(){return this._getter('funds_currency')}
 set funds_currency(v){this._setter('funds_currency',v)}
@@ -8054,78 +7358,702 @@ class CatChoice_paramsManager extends CatManager {
   }
 }
 $p.cat.create('choice_params', CatChoice_paramsManager, false);
-class DocPurchase extends DocObj{
-get organization(){return this._getter('organization')}
-set organization(v){this._setter('organization',v)}
-get partner(){return this._getter('partner')}
-set partner(v){this._setter('partner',v)}
-get department(){return this._getter('department')}
-set department(v){this._setter('department',v)}
-get warehouse(){return this._getter('warehouse')}
-set warehouse(v){this._setter('warehouse',v)}
-get doc_amount(){return this._getter('doc_amount')}
-set doc_amount(v){this._setter('doc_amount',v)}
-get responsible(){return this._getter('responsible')}
-set responsible(v){this._setter('responsible',v)}
+class CatProject_stages extends CatObj{
 get note(){return this._getter('note')}
 set note(v){this._setter('note',v)}
-get goods(){return this._getter_ts('goods')}
-set goods(v){this._setter_ts('goods',v)}
-get services(){return this._getter_ts('services')}
-set services(v){this._setter_ts('services',v)}
-get extra_fields(){return this._getter_ts('extra_fields')}
-set extra_fields(v){this._setter_ts('extra_fields',v)}
+get grouping(){return this._getter('grouping')}
+set grouping(v){this._setter('grouping',v)}
 }
-$p.DocPurchase = DocPurchase;
-class DocPurchaseGoodsRow extends TabularSectionRow{
-get nom(){return this._getter('nom')}
-set nom(v){this._setter('nom',v)}
-get nom_characteristic(){return this._getter('nom_characteristic')}
-set nom_characteristic(v){this._setter('nom_characteristic',v)}
-get quantity(){return this._getter('quantity')}
-set quantity(v){this._setter('quantity',v)}
-get unit(){return this._getter('unit')}
-set unit(v){this._setter('unit',v)}
-get price(){return this._getter('price')}
-set price(v){this._setter('price',v)}
-get amount(){return this._getter('amount')}
-set amount(v){this._setter('amount',v)}
-get vat_rate(){return this._getter('vat_rate')}
-set vat_rate(v){this._setter('vat_rate',v)}
-get vat_amount(){return this._getter('vat_amount')}
-set vat_amount(v){this._setter('vat_amount',v)}
-get buyers_order(){return this._getter('buyers_order')}
-set buyers_order(v){this._setter('buyers_order',v)}
-}
-$p.DocPurchaseGoodsRow = DocPurchaseGoodsRow;
-class DocPurchaseServicesRow extends TabularSectionRow{
-get nom(){return this._getter('nom')}
-set nom(v){this._setter('nom',v)}
-get content(){return this._getter('content')}
-set content(v){this._setter('content',v)}
-get quantity(){return this._getter('quantity')}
-set quantity(v){this._setter('quantity',v)}
-get price(){return this._getter('price')}
-set price(v){this._setter('price',v)}
-get amount(){return this._getter('amount')}
-set amount(v){this._setter('amount',v)}
-get vat_rate(){return this._getter('vat_rate')}
-set vat_rate(v){this._setter('vat_rate',v)}
-get vat_amount(){return this._getter('vat_amount')}
-set vat_amount(v){this._setter('vat_amount',v)}
-get nom_group(){return this._getter('nom_group')}
-set nom_group(v){this._setter('nom_group',v)}
+$p.CatProject_stages = CatProject_stages;
+$p.cat.create('project_stages');
+class CatWork_centers extends CatObj{
 get department(){return this._getter('department')}
 set department(v){this._setter('department',v)}
-get cost_item(){return this._getter('cost_item')}
-set cost_item(v){this._setter('cost_item',v)}
-get project(){return this._getter('project')}
-set project(v){this._setter('project',v)}
-get buyers_order(){return this._getter('buyers_order')}
-set buyers_order(v){this._setter('buyers_order',v)}
+get plan_multiplicity(){return this._getter('plan_multiplicity')}
+set plan_multiplicity(v){this._setter('plan_multiplicity',v)}
+get available(){return this._getter('available')}
+set available(v){this._setter('available',v)}
+get parent(){return this._getter('parent')}
+set parent(v){this._setter('parent',v)}
+get work_center_kinds(){return this._getter_ts('work_center_kinds')}
+set work_center_kinds(v){this._setter_ts('work_center_kinds',v)}
+get extra_fields(){return this._getter_ts('extra_fields')}
+set extra_fields(v){this._setter_ts('extra_fields',v)}
+get time_standard(){return this._getter_ts('time_standard')}
+set time_standard(v){this._setter_ts('time_standard',v)}
 }
-$p.DocPurchaseServicesRow = DocPurchaseServicesRow;
-$p.doc.create('purchase');
+$p.CatWork_centers = CatWork_centers;
+class CatWork_centersWork_center_kindsRow extends TabularSectionRow{
+get kind(){return this._getter('kind')}
+set kind(v){this._setter('kind',v)}
+}
+$p.CatWork_centersWork_center_kindsRow = CatWork_centersWork_center_kindsRow;
+class CatWork_centersTime_standardRow extends TabularSectionRow{
+get recipient(){return this._getter('recipient')}
+set recipient(v){this._setter('recipient',v)}
+get event_time(){return this._getter('event_time')}
+set event_time(v){this._setter('event_time',v)}
+get work_shift(){return this._getter('work_shift')}
+set work_shift(v){this._setter('work_shift',v)}
+}
+$p.CatWork_centersTime_standardRow = CatWork_centersTime_standardRow;
+$p.cat.create('work_centers');
+class CatPlanning_keys extends CatObj{
+get obj(){return this._getter('obj')}
+set obj(v){this._setter('obj',v)}
+get specimen(){return this._getter('specimen')}
+set specimen(v){this._setter('specimen',v)}
+get elm(){return this._getter('elm')}
+set elm(v){this._setter('elm',v)}
+get region(){return this._getter('region')}
+set region(v){this._setter('region',v)}
+get type(){return this._getter('type')}
+set type(v){this._setter('type',v)}
+get calc_order(){return this._getter('calc_order')}
+set calc_order(v){this._setter('calc_order',v)}
+}
+$p.CatPlanning_keys = CatPlanning_keys;
+$p.cat.create('planning_keys');
+class CatProduct_fragments extends CatObj{
+get calc_order(){return this._getter('calc_order')}
+set calc_order(v){this._setter('calc_order',v)}
+get route(){return this._getter('route')}
+set route(v){this._setter('route',v)}
+get force_route(){return this._getter('force_route')}
+set force_route(v){this._setter('force_route',v)}
+get exclude_route(){return this._getter('exclude_route')}
+set exclude_route(v){this._setter('exclude_route',v)}
+get branch(){return this._getter('branch')}
+set branch(v){this._setter('branch',v)}
+get composition(){return this._getter_ts('composition')}
+set composition(v){this._setter_ts('composition',v)}
+}
+$p.CatProduct_fragments = CatProduct_fragments;
+class CatProduct_fragmentsCompositionRow extends TabularSectionRow{
+get characteristic(){return this._getter('characteristic')}
+set characteristic(v){this._setter('characteristic',v)}
+get elm(){return this._getter('elm')}
+set elm(v){this._setter('elm',v)}
+}
+$p.CatProduct_fragmentsCompositionRow = CatProduct_fragmentsCompositionRow;
+$p.cat.create('product_fragments');
+class CatProducts extends CatObj{
+get calc_order(){return this._getter('calc_order')}
+set calc_order(v){this._setter('calc_order',v)}
+get note(){return this._getter('note')}
+set note(v){this._setter('note',v)}
+get obj_delivery_state(){return this._getter('obj_delivery_state')}
+set obj_delivery_state(v){this._setter('obj_delivery_state',v)}
+get route(){return this._getter('route')}
+set route(v){this._setter('route',v)}
+get force_route(){return this._getter('force_route')}
+set force_route(v){this._setter('force_route',v)}
+get exclude_route(){return this._getter('exclude_route')}
+set exclude_route(v){this._setter('exclude_route',v)}
+get branch(){return this._getter('branch')}
+set branch(v){this._setter('branch',v)}
+get owner(){return this._getter('owner')}
+set owner(v){this._setter('owner',v)}
+get links(){return this._getter_ts('links')}
+set links(v){this._setter_ts('links',v)}
+get struct(){return this._getter_ts('struct')}
+set struct(v){this._setter_ts('struct',v)}
+get params(){return this._getter_ts('params')}
+set params(v){this._setter_ts('params',v)}
+get profiles(){return this._getter_ts('profiles')}
+set profiles(v){this._setter_ts('profiles',v)}
+}
+$p.CatProducts = CatProducts;
+class CatProductsLinksRow extends TabularSectionRow{
+get kind(){return this._getter('kind')}
+set kind(v){this._setter('kind',v)}
+get obj(){return this._getter('obj')}
+set obj(v){this._setter('obj',v)}
+get address(){return this._getter('address')}
+set address(v){this._setter('address',v)}
+}
+$p.CatProductsLinksRow = CatProductsLinksRow;
+class CatProductsStructRow extends TabularSectionRow{
+get kind(){return this._getter('kind')}
+set kind(v){this._setter('kind',v)}
+get region(){return this._getter('region')}
+set region(v){this._setter('region',v)}
+get parent(){return this._getter('parent')}
+set parent(v){this._setter('parent',v)}
+get address(){return this._getter('address')}
+set address(v){this._setter('address',v)}
+get sys(){return this._getter('sys')}
+set sys(v){this._setter('sys',v)}
+get inset(){return this._getter('inset')}
+set inset(v){this._setter('inset',v)}
+get open_type(){return this._getter('open_type')}
+set open_type(v){this._setter('open_type',v)}
+get direction(){return this._getter('direction')}
+set direction(v){this._setter('direction',v)}
+get furn(){return this._getter('furn')}
+set furn(v){this._setter('furn',v)}
+get params(){return this._getter('params')}
+set params(v){this._setter('params',v)}
+get svg_path(){return this._getter('svg_path')}
+set svg_path(v){this._setter('svg_path',v)}
+get children(){return this._getter('children')}
+set children(v){this._setter('children',v)}
+get profiles(){return this._getter('profiles')}
+set profiles(v){this._setter('profiles',v)}
+}
+$p.CatProductsStructRow = CatProductsStructRow;
+class CatProductsParamsRow extends TabularSectionRow{
+get param(){return this._getter('param')}
+set param(v){this._setter('param',v)}
+get value(){return this._getter('value')}
+set value(v){this._setter('value',v)}
+get hide(){return this._getter('hide')}
+set hide(v){this._setter('hide',v)}
+}
+$p.CatProductsParamsRow = CatProductsParamsRow;
+class CatProductsProfilesRow extends TabularSectionRow{
+get bv(){return this._getter('bv')}
+set bv(v){this._setter('bv',v)}
+get bx(){return this._getter('bx')}
+set bx(v){this._setter('bx',v)}
+get by(){return this._getter('by')}
+set by(v){this._setter('by',v)}
+get bcnn(){return this._getter('bcnn')}
+set bcnn(v){this._setter('bcnn',v)}
+get bcnno(){return this._getter('bcnno')}
+set bcnno(v){this._setter('bcnno',v)}
+get ev(){return this._getter('ev')}
+set ev(v){this._setter('ev',v)}
+get ex(){return this._getter('ex')}
+set ex(v){this._setter('ex',v)}
+get ey(){return this._getter('ey')}
+set ey(v){this._setter('ey',v)}
+get ecnn(){return this._getter('ecnn')}
+set ecnn(v){this._setter('ecnn',v)}
+get ecnno(){return this._getter('ecnno')}
+set ecnno(v){this._setter('ecnno',v)}
+get offset(){return this._getter('offset')}
+set offset(v){this._setter('offset',v)}
+get svg_path(){return this._getter('svg_path')}
+set svg_path(v){this._setter('svg_path',v)}
+get params(){return this._getter('params')}
+set params(v){this._setter('params',v)}
+get children(){return this._getter('children')}
+set children(v){this._setter('children',v)}
+}
+$p.CatProductsProfilesRow = CatProductsProfilesRow;
+$p.cat.create('products');
+class CatMargin_coefficients extends CatObj{
+get is_buyer(){return this._getter('is_buyer')}
+set is_buyer(v){this._setter('is_buyer',v)}
+get kind(){return this._getter('kind')}
+set kind(v){this._setter('kind',v)}
+get owner(){return this._getter('owner')}
+set owner(v){this._setter('owner',v)}
+get extra_charge(){return this._getter_ts('extra_charge')}
+set extra_charge(v){this._setter_ts('extra_charge',v)}
+}
+$p.CatMargin_coefficients = CatMargin_coefficients;
+class CatMargin_coefficientsExtra_chargeRow extends TabularSectionRow{
+get period(){return this._getter('period')}
+set period(v){this._setter('period',v)}
+get obj(){return this._getter('obj')}
+set obj(v){this._setter('obj',v)}
+get coefficient(){return this._getter('coefficient')}
+set coefficient(v){this._setter('coefficient',v)}
+}
+$p.CatMargin_coefficientsExtra_chargeRow = CatMargin_coefficientsExtra_chargeRow;
+class CatMargin_coefficientsManager extends CatManager {
+
+  slice({date, kind = 0, calc_order_row}) {
+    const {CoefficientsMap} = this.constructor;
+    const res = new CoefficientsMap();
+    const {branch, partner} = calc_order_row._owner._owner;
+    let source;
+    this.find_rows({kind, is_buyer: partner.abc}, obj => {
+      if(obj.owner instanceof CatAbonents && obj.extra_charge.count()) {
+        source = obj;
+        return false;
+      }
+    });
+    if(branch instanceof CatBranches && !branch.empty()) {
+      this.find_rows({kind, is_buyer: partner.abc}, obj => {
+        if(obj.owner && branch._hierarchy(obj.owner) && obj.extra_charge.count()){
+          if(source.owner instanceof CatAbonents || obj.owner._hierarchy(source.owner)) {
+            source = obj;
+          }
+          if(branch === obj.owner) {
+            return false;
+          }
+        }
+      });
+    }
+    for(const row of (source?.extra_charge || [])) {
+      if(row.period > date) {
+        continue;
+      }
+      const obj = row.obj || null;
+      if(obj instanceof CatParameters_keys) {
+        if(obj.check_condition({calc_order_row})) {
+          res.clear();
+          const coefficient = row.coefficient || 0;
+          res.coefficient = () => coefficient;
+          break;
+        }
+        else {
+          continue;
+        }        
+      }
+      res.set(obj, row);
+    }
+    return res;
+  }
+
+    static CoefficientsMap = class CoefficientsMap extends Map {
+
+        constructor() {
+      super();
+      const {pricing} = $p.job_prm;
+      this.price_groups = pricing.displacing_price_group || [];
+      this.nom_groups = pricing.displacing_nom_group || {};
+    }
+
+    replenish(obj, ox) {
+      for(const [key, value] of this) {
+        if(key && obj._hierarchy(key)) {
+          if(obj === key) {
+            this.set(obj, value);
+            break;
+          }
+          if(obj.parent === key || !this.has(obj)) {
+            this.set(obj, value);
+          }
+        }
+      }
+      if(!this.has(obj) && ox) {
+        const pl = ox.owner.nom_group;
+        if(!pl.empty()) {
+          if(!this.has(pl)) {
+            this.replenish(pl);
+          }
+          if(this.has(pl)) {
+            this.set(obj, this.get(pl));
+          }
+        }
+      }
+    }
+
+    coefficient(row) {
+      let {_owner: {_owner}, nom: {price_group}} = row;
+      let obj, crow;
+      if(this.price_groups.includes(price_group)) {
+        obj = price_group;
+      }
+      else {
+        crow = row.elm < 0 && _owner.constructions.find({cnstr: -row.elm});
+        obj = crow?.furn || _owner.sys;
+        if(obj.empty()) {
+          const {leading_product, origin} = _owner;
+          if(leading_product.empty()) {
+            obj = origin;
+          }
+          else {
+            const {owner} = _owner;
+            const map = this.nom_groups[owner.ref] || this.nom_groups[owner.nom_group.ref];
+            if(map) {
+              obj = map;
+            }
+            else {
+              obj = leading_product.sys;
+              _owner = leading_product;
+            }
+          }
+        }  
+      }
+
+            if(!this.has(obj)) {
+        this.replenish(obj, _owner);
+        if(!this.has(obj)) {
+          if(obj instanceof CatInsert_bind) {
+            for(const {inset} of obj.inserts) {
+              if(!this.has(inset)) {
+                this.replenish(inset, _owner);
+              }
+              if(this.has(inset)) {
+                this.set(obj, this.get(inset));
+                break;
+              }
+              else {
+                this.set(obj, this.get(null) || {coefficient: 0});
+              }
+            }
+          }
+          else if(obj === crow?.furn) {
+            const {sys} = _owner;
+            if(!this.has(sys)) {
+              this.replenish(sys, _owner);
+            }
+            if(this.has(sys)) {
+              this.set(obj, this.get(sys));
+            }
+            else {
+              this.set(obj, this.get(null) || {coefficient: 0});
+            }
+          }
+          else {
+            this.set(obj, this.get(null) || {coefficient: 0});
+          }
+        }
+      }
+      return this.get(obj).coefficient || 0;
+    }
+  }
+}
+$p.cat.create('margin_coefficients', CatMargin_coefficientsManager, false);
+class CatSpecifications extends CatObj{
+get calc_order(){return this._getter('calc_order')}
+set calc_order(v){this._setter('calc_order',v)}
+get characteristic(){return this._getter('characteristic')}
+set characteristic(v){this._setter('characteristic',v)}
+get production_kind(){return this._getter('production_kind')}
+set production_kind(v){this._setter('production_kind',v)}
+get owner(){return this._getter('owner')}
+set owner(v){this._setter('owner',v)}
+get composition(){return this._getter_ts('composition')}
+set composition(v){this._setter_ts('composition',v)}
+get procedures(){return this._getter_ts('procedures')}
+set procedures(v){this._setter_ts('procedures',v)}
+}
+$p.CatSpecifications = CatSpecifications;
+class CatSpecificationsCompositionRow extends TabularSectionRow{
+get composition_kinds(){return this._getter('composition_kinds')}
+set composition_kinds(v){this._setter('composition_kinds',v)}
+get nom(){return this._getter('nom')}
+set nom(v){this._setter('nom',v)}
+get characteristic(){return this._getter('characteristic')}
+set characteristic(v){this._setter('characteristic',v)}
+get unit(){return this._getter('unit')}
+set unit(v){this._setter('unit',v)}
+get specification(){return this._getter('specification')}
+set specification(v){this._setter('specification',v)}
+get quantity(){return this._getter('quantity')}
+set quantity(v){this._setter('quantity',v)}
+get cost_part(){return this._getter('cost_part')}
+set cost_part(v){this._setter('cost_part',v)}
+get stage(){return this._getter('stage')}
+set stage(v){this._setter('stage',v)}
+get elm(){return this._getter('elm')}
+set elm(v){this._setter('elm',v)}
+get region(){return this._getter('region')}
+set region(v){this._setter('region',v)}
+get clr(){return $p.cat.clrs.getter(this._obj.clr)}
+set clr(v){this._setter('clr',v)}
+get len(){return this._getter('len')}
+set len(v){this._setter('len',v)}
+get width(){return this._getter('width')}
+set width(v){this._setter('width',v)}
+get depth(){return this._getter('depth')}
+set depth(v){this._setter('depth',v)}
+get s(){return this._getter('s')}
+set s(v){this._setter('s',v)}
+get alp1(){return this._getter('alp1')}
+set alp1(v){this._setter('alp1',v)}
+get alp2(){return this._getter('alp2')}
+set alp2(v){this._setter('alp2',v)}
+get qty(){return this._getter('qty')}
+set qty(v){this._setter('qty',v)}
+get totqty(){return this._getter('totqty')}
+set totqty(v){this._setter('totqty',v)}
+get price(){return this._getter('price')}
+set price(v){this._setter('price',v)}
+get amount(){return this._getter('amount')}
+set amount(v){this._setter('amount',v)}
+get amount_marged(){return this._getter('amount_marged')}
+set amount_marged(v){this._setter('amount_marged',v)}
+get origin(){return this._getter('origin')}
+set origin(v){this._setter('origin',v)}
+get half_stuff(){return this._getter('half_stuff')}
+set half_stuff(v){this._setter('half_stuff',v)}
+}
+$p.CatSpecificationsCompositionRow = CatSpecificationsCompositionRow;
+class CatSpecificationsProceduresRow extends TabularSectionRow{
+get procedure(){return this._getter('procedure')}
+set procedure(v){this._setter('procedure',v)}
+get time_standard(){return this._getter('time_standard')}
+set time_standard(v){this._setter('time_standard',v)}
+get quantity(){return this._getter('quantity')}
+set quantity(v){this._setter('quantity',v)}
+get stage(){return this._getter('stage')}
+set stage(v){this._setter('stage',v)}
+}
+$p.CatSpecificationsProceduresRow = CatSpecificationsProceduresRow;
+$p.cat.create('specifications');
+class CatSupplier_restrictions extends CatObj{
+get recipient(){return this._getter('recipient')}
+set recipient(v){this._setter('recipient',v)}
+get composition(){return this._getter_ts('composition')}
+set composition(v){this._setter_ts('composition',v)}
+}
+$p.CatSupplier_restrictions = CatSupplier_restrictions;
+class CatSupplier_restrictionsCompositionRow extends TabularSectionRow{
+get period(){return this._getter('period')}
+set period(v){this._setter('period',v)}
+get nom(){return this._getter('nom')}
+set nom(v){this._setter('nom',v)}
+get characteristic(){return this._getter('characteristic')}
+set characteristic(v){this._setter('characteristic',v)}
+get procedure(){return this._getter('procedure')}
+set procedure(v){this._setter('procedure',v)}
+}
+$p.CatSupplier_restrictionsCompositionRow = CatSupplier_restrictionsCompositionRow;
+class CatSupplier_restrictionsManager extends CatManager {
+
+  load_array(aattr, force) {
+    const res = super.load_array(aattr, force);
+    if(!this.index) {
+      this.index = new Map();
+    }
+    const {index} = this;
+    for(const {composition} of res) {
+      for(const {period, nom, characteristic, procedure} of composition) {
+        if(!index.has(nom)) {
+          index.set(nom, []);
+        }
+        index.get(nom).push({period, characteristic, procedure});
+      }
+    }
+    for(const [nom, rows] of index) {
+      rows.sort((a, b) => a.period - b.period);
+    }
+
+    return res;
+  }
+
+    check(specification, noms, date) {
+    const {index} = this;
+    const add = new Map();
+    for(const [nom, cxs] of noms) {
+      if(index.has(nom)) {
+        const rows = index.get(nom).filter(row => date >= row.period);
+        if(rows.length) {
+          for(const cx of cxs) {
+            for(const row of rows) {
+              const {characteristic} = row;
+              if(characteristic === cx) {
+                if(!add.has(row.procedure)) {
+                  add.set(row.procedure, new Set());
+                }
+                add.get(row.procedure).add(nom);
+              }
+            }
+          }
+        }
+      }
+    }
+    for(const [nom, noms] of add) {
+      const row = specification.add({nom, dop: -2});
+      row.specify = Array.from(noms).map(v => v.name).join(',');
+    }
+  }
+
+  checkDirect(nom, cx, date) {
+    const {index} = this;
+    if(index.has(nom)) {
+      const rows = index.get(nom).filter(row => date >= row.period);
+      for(const row of rows) {
+        const {characteristic} = row;
+        if(characteristic === cx || cx.empty() && !characteristic) {
+          return {
+            nom: row.procedure,
+            specify: nom.name,
+            elm: 0,
+          };
+        }
+      }
+    }
+  }
+
+  }
+$p.cat.create('supplier_restrictions', CatSupplier_restrictionsManager, false);
+class CatProperty_values_hierarchy extends CatObj{
+get heft(){return this._getter('heft')}
+set heft(v){this._setter('heft',v)}
+get full_name(){return this._getter('full_name')}
+set full_name(v){this._setter('full_name',v)}
+get sorting_field(){return this._getter('sorting_field')}
+set sorting_field(v){this._setter('sorting_field',v)}
+get owner(){return this._getter('owner')}
+set owner(v){this._setter('owner',v)}
+get parent(){return this._getter('parent')}
+set parent(v){this._setter('parent',v)}
+}
+$p.CatProperty_values_hierarchy = CatProperty_values_hierarchy;
+$p.cat.create('property_values_hierarchy');
+class CatBranches extends CatObj{
+get suffix(){return this._getter('suffix')}
+set suffix(v){this._setter('suffix',v)}
+get lang(){return this._getter('lang')}
+set lang(v){this._setter('lang',v)}
+get direct(){return this._getter('direct')}
+set direct(v){this._setter('direct',v)}
+get use(){return this._getter('use')}
+set use(v){this._setter('use',v)}
+get no_mdm(){return this._getter('no_mdm')}
+set no_mdm(v){this._setter('no_mdm',v)}
+get no_partners(){return this._getter('no_partners')}
+set no_partners(v){this._setter('no_partners',v)}
+get no_divisions(){return this._getter('no_divisions')}
+set no_divisions(v){this._setter('no_divisions',v)}
+get filter(){return this._getter('filter')}
+set filter(v){this._setter('filter',v)}
+get part(){return this._getter('part')}
+set part(v){this._setter('part',v)}
+get parent(){return this._getter('parent')}
+set parent(v){this._setter('parent',v)}
+get organizations(){return this._getter_ts('organizations')}
+set organizations(v){this._setter_ts('organizations',v)}
+get partners(){return this._getter_ts('partners')}
+set partners(v){this._setter_ts('partners',v)}
+get divisions(){return this._getter_ts('divisions')}
+set divisions(v){this._setter_ts('divisions',v)}
+get price_types(){return this._getter_ts('price_types')}
+set price_types(v){this._setter_ts('price_types',v)}
+get keys(){return this._getter_ts('keys')}
+set keys(v){this._setter_ts('keys',v)}
+get extra_fields(){return this._getter_ts('extra_fields')}
+set extra_fields(v){this._setter_ts('extra_fields',v)}
+get formulas(){return this._getter_ts('formulas')}
+set formulas(v){this._setter_ts('formulas',v)}
+}
+$p.CatBranches = CatBranches;
+class CatBranchesOrganizationsRow extends TabularSectionRow{
+get acl_obj(){return this._getter('acl_obj')}
+set acl_obj(v){this._setter('acl_obj',v)}
+get by_default(){return this._getter('by_default')}
+set by_default(v){this._setter('by_default',v)}
+}
+$p.CatBranchesOrganizationsRow = CatBranchesOrganizationsRow;
+class CatBranchesPartnersRow extends TabularSectionRow{
+get acl_obj(){return this._getter('acl_obj')}
+set acl_obj(v){this._setter('acl_obj',v)}
+get by_default(){return this._getter('by_default')}
+set by_default(v){this._setter('by_default',v)}
+}
+$p.CatBranchesPartnersRow = CatBranchesPartnersRow;
+class CatBranchesDivisionsRow extends TabularSectionRow{
+get acl_obj(){return this._getter('acl_obj')}
+set acl_obj(v){this._setter('acl_obj',v)}
+get by_default(){return this._getter('by_default')}
+set by_default(v){this._setter('by_default',v)}
+}
+$p.CatBranchesDivisionsRow = CatBranchesDivisionsRow;
+class CatBranchesPrice_typesRow extends TabularSectionRow{
+get acl_obj(){return this._getter('acl_obj')}
+set acl_obj(v){this._setter('acl_obj',v)}
+}
+$p.CatBranchesPrice_typesRow = CatBranchesPrice_typesRow;
+class CatBranchesKeysRow extends TabularSectionRow{
+get acl_obj(){return this._getter('acl_obj')}
+set acl_obj(v){this._setter('acl_obj',v)}
+}
+$p.CatBranchesKeysRow = CatBranchesKeysRow;
+class CatBranchesFormulasRow extends TabularSectionRow{
+get acl_obj(){return this._getter('acl_obj')}
+set acl_obj(v){this._setter('acl_obj',v)}
+get exclude(){return this._getter('exclude')}
+set exclude(v){this._setter('exclude',v)}
+}
+$p.CatBranchesFormulasRow = CatBranchesFormulasRow;
+class CatBranchesManager extends CatManager {
+
+  constructor (owner, class_name) {
+    super(owner, class_name);
+
+    const {adapters: {pouch}, job_prm, enm, cat, dp} = $p;
+
+    !job_prm.is_node && pouch.once('pouch_complete_loaded', () => {
+      const {current_user} = $p;
+
+      let next = Promise.resolve();
+
+      if(job_prm.properties && current_user && !current_user.branch.empty() && job_prm.builder) {
+
+        const {ПараметрВыбора} = enm.parameters_keys_applying;
+        const {furn, sys, client_of_dealer_mode} = job_prm.properties;
+
+        const branch_filter = job_prm.builder.branch_filter = {furn: [], sys: []};
+        next.then(() => current_user.branch.is_new() ? current_user.branch.load() : current_user.branch)
+          .then(({keys, divisions}) => {
+            const add = ({acl_obj}) => {
+              if(acl_obj.applying == ПараметрВыбора) {
+                acl_obj.params.forEach(({property, value}) => {
+                  if(property === furn) {
+                    !branch_filter.furn.includes(value) && branch_filter.furn.push(value);
+                  }
+                  else if(property === sys) {
+                    !branch_filter.sys.includes(value) && branch_filter.sys.push(value);
+                  }
+                });
+              }
+            };
+            keys.forEach(add);
+            divisions.forEach(({acl_obj}) => {
+              acl_obj.keys.forEach(add);
+              acl_obj.extra_fields.find_rows({property: client_of_dealer_mode}, ({value}) => {
+                job_prm.builder.client_of_dealer_mode = value;
+              });
+            });
+          })
+          .then(() => {
+
+            if(branch_filter.furn.length) {
+              const mf = cat.characteristics.metadata('constructions').fields.furn;
+              mf.choice_params.push({
+                name: 'ref',
+                path: {inh: branch_filter.furn}
+              });
+            }
+            if(branch_filter.sys.length) {
+              const mf = dp.buyers_order.metadata().fields.sys;
+              mf.choice_params = [{
+                name: 'ref',
+                path: {inh: branch_filter.sys}
+              }];
+            }
+
+          })
+          .catch((err) => null);
+
+      }
+    });
+  }
+
+}
+$p.cat.create('branches', CatBranchesManager, false);
+class CatNom_units extends CatObj{
+get qualifier_unit(){return this._getter('qualifier_unit')}
+set qualifier_unit(v){this._setter('qualifier_unit',v)}
+get heft(){return this._getter('heft')}
+set heft(v){this._setter('heft',v)}
+get volume(){return this._getter('volume')}
+set volume(v){this._setter('volume',v)}
+get coefficient(){return this._getter('coefficient')}
+set coefficient(v){this._setter('coefficient',v)}
+get rounding_threshold(){return this._getter('rounding_threshold')}
+set rounding_threshold(v){this._setter('rounding_threshold',v)}
+get owner(){return this._getter('owner')}
+set owner(v){this._setter('owner',v)}
+}
+$p.CatNom_units = CatNom_units;
+$p.cat.create('nom_units');
+class CatMeta_ids extends CatObj{
+get full_moniker(){return this._getter('full_moniker')}
+set full_moniker(v){this._setter('full_moniker',v)}
+get parent(){return this._getter('parent')}
+set parent(v){this._setter('parent',v)}
+}
+$p.CatMeta_ids = CatMeta_ids;
+$p.cat.create('meta_ids');
 class DocPurchase_order extends DocObj{
 get organization(){return this._getter('organization')}
 set organization(v){this._setter('organization',v)}
@@ -9332,26 +9260,6 @@ class DocCalc_orderManager extends DocManager {
 
 }
 $p.doc.create('calc_order', DocCalc_orderManager, false);
-class DocCredit_card_order extends DocObj{
-get organization(){return this._getter('organization')}
-set organization(v){this._setter('organization',v)}
-get partner(){return this._getter('partner')}
-set partner(v){this._setter('partner',v)}
-get department(){return this._getter('department')}
-set department(v){this._setter('department',v)}
-get doc_amount(){return this._getter('doc_amount')}
-set doc_amount(v){this._setter('doc_amount',v)}
-get responsible(){return this._getter('responsible')}
-set responsible(v){this._setter('responsible',v)}
-get note(){return this._getter('note')}
-set note(v){this._setter('note',v)}
-get payment_details(){return this._getter_ts('payment_details')}
-set payment_details(v){this._setter_ts('payment_details',v)}
-get extra_fields(){return this._getter_ts('extra_fields')}
-set extra_fields(v){this._setter_ts('extra_fields',v)}
-}
-$p.DocCredit_card_order = DocCredit_card_order;
-$p.doc.create('credit_card_order');
 class DocWork_centers_performance extends DocObj{
 get start_date(){return this._getter('start_date')}
 set start_date(v){this._setter('start_date',v)}
@@ -9707,6 +9615,98 @@ set power(v){this._setter('power',v)}
 }
 $p.DocScaning = DocScaning;
 $p.doc.create('scaning');
+class DocPurchase extends DocObj{
+get organization(){return this._getter('organization')}
+set organization(v){this._setter('organization',v)}
+get partner(){return this._getter('partner')}
+set partner(v){this._setter('partner',v)}
+get department(){return this._getter('department')}
+set department(v){this._setter('department',v)}
+get warehouse(){return this._getter('warehouse')}
+set warehouse(v){this._setter('warehouse',v)}
+get doc_amount(){return this._getter('doc_amount')}
+set doc_amount(v){this._setter('doc_amount',v)}
+get responsible(){return this._getter('responsible')}
+set responsible(v){this._setter('responsible',v)}
+get note(){return this._getter('note')}
+set note(v){this._setter('note',v)}
+get goods(){return this._getter_ts('goods')}
+set goods(v){this._setter_ts('goods',v)}
+get services(){return this._getter_ts('services')}
+set services(v){this._setter_ts('services',v)}
+get extra_fields(){return this._getter_ts('extra_fields')}
+set extra_fields(v){this._setter_ts('extra_fields',v)}
+}
+$p.DocPurchase = DocPurchase;
+class DocPurchaseGoodsRow extends TabularSectionRow{
+get nom(){return this._getter('nom')}
+set nom(v){this._setter('nom',v)}
+get nom_characteristic(){return this._getter('nom_characteristic')}
+set nom_characteristic(v){this._setter('nom_characteristic',v)}
+get quantity(){return this._getter('quantity')}
+set quantity(v){this._setter('quantity',v)}
+get unit(){return this._getter('unit')}
+set unit(v){this._setter('unit',v)}
+get price(){return this._getter('price')}
+set price(v){this._setter('price',v)}
+get amount(){return this._getter('amount')}
+set amount(v){this._setter('amount',v)}
+get vat_rate(){return this._getter('vat_rate')}
+set vat_rate(v){this._setter('vat_rate',v)}
+get vat_amount(){return this._getter('vat_amount')}
+set vat_amount(v){this._setter('vat_amount',v)}
+get buyers_order(){return this._getter('buyers_order')}
+set buyers_order(v){this._setter('buyers_order',v)}
+}
+$p.DocPurchaseGoodsRow = DocPurchaseGoodsRow;
+class DocPurchaseServicesRow extends TabularSectionRow{
+get nom(){return this._getter('nom')}
+set nom(v){this._setter('nom',v)}
+get content(){return this._getter('content')}
+set content(v){this._setter('content',v)}
+get quantity(){return this._getter('quantity')}
+set quantity(v){this._setter('quantity',v)}
+get price(){return this._getter('price')}
+set price(v){this._setter('price',v)}
+get amount(){return this._getter('amount')}
+set amount(v){this._setter('amount',v)}
+get vat_rate(){return this._getter('vat_rate')}
+set vat_rate(v){this._setter('vat_rate',v)}
+get vat_amount(){return this._getter('vat_amount')}
+set vat_amount(v){this._setter('vat_amount',v)}
+get nom_group(){return this._getter('nom_group')}
+set nom_group(v){this._setter('nom_group',v)}
+get department(){return this._getter('department')}
+set department(v){this._setter('department',v)}
+get cost_item(){return this._getter('cost_item')}
+set cost_item(v){this._setter('cost_item',v)}
+get project(){return this._getter('project')}
+set project(v){this._setter('project',v)}
+get buyers_order(){return this._getter('buyers_order')}
+set buyers_order(v){this._setter('buyers_order',v)}
+}
+$p.DocPurchaseServicesRow = DocPurchaseServicesRow;
+$p.doc.create('purchase');
+class DocCredit_card_order extends DocObj{
+get organization(){return this._getter('organization')}
+set organization(v){this._setter('organization',v)}
+get partner(){return this._getter('partner')}
+set partner(v){this._setter('partner',v)}
+get department(){return this._getter('department')}
+set department(v){this._setter('department',v)}
+get doc_amount(){return this._getter('doc_amount')}
+set doc_amount(v){this._setter('doc_amount',v)}
+get responsible(){return this._getter('responsible')}
+set responsible(v){this._setter('responsible',v)}
+get note(){return this._getter('note')}
+set note(v){this._setter('note',v)}
+get payment_details(){return this._getter_ts('payment_details')}
+set payment_details(v){this._setter_ts('payment_details',v)}
+get extra_fields(){return this._getter_ts('extra_fields')}
+set extra_fields(v){this._setter_ts('extra_fields',v)}
+}
+$p.DocCredit_card_order = DocCredit_card_order;
+$p.doc.create('credit_card_order');
 class IregLog_view extends RegisterRow{
 get key(){return this._getter('key')}
 set key(v){this._setter('key',v)}
@@ -9880,6 +9880,8 @@ get furn(){return this._getter('furn')}
 set furn(v){this._setter('furn',v)}
 get inset(){return this._getter('inset')}
 set inset(v){this._setter('inset',v)}
+get nom_group(){return this._getter('nom_group')}
+set nom_group(v){this._setter('nom_group',v)}
 get product_params(){return this._getter_ts('product_params')}
 set product_params(v){this._setter_ts('product_params',v)}
 get production(){return this._getter_ts('production')}
@@ -9948,6 +9950,8 @@ get use(){return this._getter('use')}
 set use(v){this._setter('use',v)}
 get nom_group(){return this._getter('nom_group')}
 set nom_group(v){this._setter('nom_group',v)}
+get grouping(){return this._getter('grouping')}
+set grouping(v){this._setter('grouping',v)}
 }
 $p.DpBuyers_orderProductionRow = DpBuyers_orderProductionRow;
 class DpBuyers_orderGlass_specificationRow extends TabularSectionRow{
